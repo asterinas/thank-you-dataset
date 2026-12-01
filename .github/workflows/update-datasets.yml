@@ -6,20 +6,23 @@ on:
     # run at 4am in the morning on every Monday.
     - cron: '0 4 * * 1'
 
+permissions:
+  contents: write
+
 jobs:
   update-datasets:
     runs-on: ubuntu-latest
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v2
+      uses: actions/checkout@v6
       with:
         submodules: 'true'
 
     - name: Set up Python
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@v6
       with:
-        python-version: '3.8'
+        python-version: '3.12'
 
     - name: Run gen_dataset script
       run: |
@@ -30,5 +33,7 @@ jobs:
         git config --global user.name 'Github Action'
         git config --global user.email 'action@github.com'
         git add -u
-        git commit -m "Update contributors dataset"
-        git push
+        if ! git diff --cached --quiet; then
+          git commit -m "Update contributors dataset"
+          git push
+        fi
