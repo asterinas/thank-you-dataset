@@ -2,361 +2,396 @@
    {
       "rank": 1,
       "name": "Ruihan Li",
-      "score": 502
+      "score": 522
    },
    {
       "rank": 2,
-      "name": "Chengjun Chen",
-      "score": 253
+      "name": "Jianfeng Jiang",
+      "score": 312
    },
    {
       "rank": 3,
-      "name": "Qingsong Chen",
-      "score": 247
+      "name": "Chengjun Chen",
+      "score": 231
    },
    {
       "rank": 4,
-      "name": "Jianfeng Jiang",
-      "score": 241
+      "name": "Tao Su",
+      "score": 161
    },
    {
       "rank": 5,
-      "name": "Xinyi Yu",
-      "score": 197
+      "name": "Linermao",
+      "score": 151
    },
    {
       "rank": 6,
-      "name": "li041",
-      "score": 195
+      "name": "Qingsong Chen",
+      "score": 138
    },
    {
       "rank": 7,
-      "name": "Tao Su",
-      "score": 160
+      "name": "Tate, Hongliang Tian",
+      "score": 120
    },
    {
       "rank": 8,
-      "name": "zjp",
-      "score": 146
+      "name": "Halifuda",
+      "score": 117
    },
    {
       "rank": 9,
-      "name": "Linermao",
-      "score": 130
-   },
-   {
-      "rank": 10,
-      "name": "Tate, Hongliang Tian",
-      "score": 129
-   },
-   {
-      "rank": 11,
       "name": "Bet4",
       "score": 116
    },
    {
-      "rank": 12,
-      "name": "Halifuda",
-      "score": 110
-   },
-   {
-      "rank": 13,
-      "name": "Ray Lee",
+      "rank": 10,
+      "name": "zjp",
       "score": 105
    },
    {
-      "rank": 14,
-      "name": "asterinas",
+      "rank": 11,
+      "name": "Ray Lee",
+      "score": 96
+   },
+   {
+      "rank": 12,
+      "name": "li041",
       "score": 94
    },
    {
+      "rank": 13,
+      "name": "le-monde-bleu",
+      "score": 86
+   },
+   {
+      "rank": 14,
+      "name": "Ruowen Qin",
+      "score": 71
+   },
+   {
       "rank": 15,
-      "name": "Wang Siyuan",
-      "score": 77
+      "name": "harry",
+      "score": 59
    },
    {
       "rank": 16,
-      "name": "Ruowen Qin",
-      "score": 60
-   },
-   {
-      "rank": 17,
-      "name": "harry",
-      "score": 55
-   },
-   {
-      "rank": 18,
-      "name": "Cautreoxit",
-      "score": 53
-   },
-   {
-      "rank": 19,
-      "name": "zzj-5341",
-      "score": 53
-   },
-   {
-      "rank": 20,
       "name": "Marsman1996",
       "score": 44
    },
    {
-      "rank": 21,
-      "name": "wyt8",
-      "score": 40
-   },
-   {
-      "rank": 22,
+      "rank": 17,
       "name": "yao",
       "score": 39
    },
    {
-      "rank": 23,
-      "name": "Junyang Zhang",
-      "score": 37
+      "rank": 18,
+      "name": "zzj-5341",
+      "score": 38
    },
    {
-      "rank": 24,
+      "rank": 19,
       "name": "volca",
       "score": 34
    },
    {
-      "rank": 25,
-      "name": "Junrui Luo",
+      "rank": 20,
+      "name": "MoFish",
       "score": 30
    },
    {
-      "rank": 26,
+      "rank": 21,
+      "name": "dragon",
+      "score": 30
+   },
+   {
+      "rank": 22,
+      "name": "Cautreoxit",
+      "score": 27
+   },
+   {
+      "rank": 23,
+      "name": "Junyang Zhang",
+      "score": 27
+   },
+   {
+      "rank": 24,
       "name": "1sh1ro",
       "score": 25
    },
    {
-      "rank": 27,
-      "name": "Hsy-Intel",
-      "score": 25
+      "rank": 25,
+      "name": "Junrui Luo",
+      "score": 24
    },
    {
-      "rank": 28,
+      "rank": 26,
       "name": "WaterWhisperer",
       "score": 24
    },
    {
-      "rank": 29,
+      "rank": 27,
+      "name": "QcN3ep",
+      "score": 23
+   },
+   {
+      "rank": 28,
       "name": "androidAppGuard",
       "score": 21
    },
    {
+      "rank": 29,
+      "name": "Boyang Xue",
+      "score": 19
+   },
+   {
       "rank": 30,
+      "name": "Hsy-Intel",
+      "score": 19
+   },
+   {
+      "rank": 31,
       "name": "co63oc",
       "score": 18
    },
    {
-      "rank": 31,
+      "rank": 32,
+      "name": "Lei Li",
+      "score": 17
+   },
+   {
+      "rank": 33,
+      "name": "lhx-ruc",
+      "score": 17
+   },
+   {
+      "rank": 34,
       "name": "Duck Ran",
       "score": 15
    },
    {
-      "rank": 32,
-      "name": "Boyang Xue",
-      "score": 14
+      "rank": 35,
+      "name": "zhuowei shao",
+      "score": 13
    },
    {
-      "rank": 33,
+      "rank": 36,
       "name": "Fan Jie",
       "score": 13
    },
    {
-      "rank": 34,
+      "rank": 37,
       "name": "Ruowen Qin",
       "score": 12
    },
    {
-      "rank": 35,
+      "rank": 38,
+      "name": "Xinyi Yu",
+      "score": 12
+   },
+   {
+      "rank": 39,
       "name": "Mohammad Razeghi",
       "score": 12
    },
    {
-      "rank": 36,
+      "rank": 40,
       "name": "FallingLeavez",
       "score": 12
    },
    {
-      "rank": 37,
-      "name": "yyda",
-      "score": 12
+      "rank": 41,
+      "name": "lwz23",
+      "score": 10
    },
    {
-      "rank": 38,
-      "name": "TankTechnology",
-      "score": 11
-   },
-   {
-      "rank": 39,
+      "rank": 42,
       "name": "Endlia",
       "score": 10
    },
    {
-      "rank": 40,
+      "rank": 43,
       "name": "Zhouqi Jiang",
       "score": 9
    },
    {
-      "rank": 41,
+      "rank": 44,
       "name": "Tonyyang0606",
       "score": 8
    },
    {
-      "rank": 42,
+      "rank": 45,
       "name": "aiqubits",
       "score": 8
    },
    {
-      "rank": 43,
+      "rank": 46,
+      "name": "lwz23",
+      "score": 7
+   },
+   {
+      "rank": 47,
       "name": "Mike Solar",
       "score": 7
    },
    {
-      "rank": 44,
+      "rank": 48,
       "name": "\u5218\u666f\u5b87",
       "score": 7
    },
    {
-      "rank": 45,
+      "rank": 49,
+      "name": "rikosellic",
+      "score": 6
+   },
+   {
+      "rank": 50,
+      "name": "Zhou JiPing",
+      "score": 6
+   },
+   {
+      "rank": 51,
       "name": "Boyang Xue",
       "score": 6
    },
    {
-      "rank": 46,
-      "name": "QcN3ep",
-      "score": 6
-   },
-   {
-      "rank": 47,
+      "rank": 52,
       "name": "Junjie Cao",
       "score": 6
    },
    {
-      "rank": 48,
-      "name": "YanLien",
-      "score": 6
+      "rank": 53,
+      "name": "JensenWei007",
+      "score": 5
    },
    {
-      "rank": 49,
+      "rank": 54,
       "name": "zhuowei shao",
       "score": 5
    },
    {
-      "rank": 50,
-      "name": "lhx-ruc",
-      "score": 4
-   },
-   {
-      "rank": 51,
-      "name": "Bitter127",
-      "score": 4
-   },
-   {
-      "rank": 52,
-      "name": "WX Chen",
-      "score": 4
-   },
-   {
-      "rank": 53,
-      "name": "Jia Qingtong",
-      "score": 4
-   },
-   {
-      "rank": 54,
-      "name": "wheatfox",
-      "score": 4
-   },
-   {
       "rank": 55,
-      "name": "FallingLeavez",
+      "name": "Philipp Schuster",
       "score": 4
    },
    {
       "rank": 56,
-      "name": "Martin Holovsky",
+      "name": "asta",
       "score": 4
    },
    {
       "rank": 57,
-      "name": "Endlia",
+      "name": "Bitter127",
       "score": 4
    },
    {
       "rank": 58,
-      "name": "wangyue789",
+      "name": "WX Chen",
       "score": 4
    },
    {
       "rank": 59,
-      "name": "Wang Yue",
+      "name": "Jia Qingtong",
       "score": 4
    },
    {
       "rank": 60,
-      "name": "Zhihang Shao",
+      "name": "wheatfox",
       "score": 4
    },
    {
       "rank": 61,
+      "name": "FallingLeavez",
+      "score": 4
+   },
+   {
+      "rank": 62,
+      "name": "TankTechnology",
+      "score": 4
+   },
+   {
+      "rank": 63,
+      "name": "Martin Holovsky",
+      "score": 4
+   },
+   {
+      "rank": 64,
+      "name": "Endlia",
+      "score": 4
+   },
+   {
+      "rank": 65,
+      "name": "wangyue789",
+      "score": 4
+   },
+   {
+      "rank": 66,
+      "name": "Wang Yue",
+      "score": 4
+   },
+   {
+      "rank": 67,
+      "name": "Zhihang Shao",
+      "score": 4
+   },
+   {
+      "rank": 68,
+      "name": "bdm-k",
+      "score": 3
+   },
+   {
+      "rank": 69,
       "name": "Shi Lei",
       "score": 3
    },
    {
-      "rank": 62,
-      "name": "dragon",
-      "score": 2
-   },
-   {
-      "rank": 63,
-      "name": "Lei Li",
-      "score": 2
-   },
-   {
-      "rank": 64,
-      "name": "bmalum",
-      "score": 2
-   },
-   {
-      "rank": 65,
-      "name": "\u671d\u5009\u6c34\u5e0c",
-      "score": 2
-   },
-   {
-      "rank": 66,
-      "name": "Jia Qingtong",
-      "score": 2
-   },
-   {
-      "rank": 67,
-      "name": "yanchaomei",
-      "score": 2
-   },
-   {
-      "rank": 68,
-      "name": "rikosellic",
-      "score": 2
-   },
-   {
-      "rank": 69,
-      "name": "Haixin Xu",
-      "score": 2
-   },
-   {
       "rank": 70,
-      "name": "YanLien",
+      "name": "Wzhongkai",
       "score": 2
    },
    {
       "rank": 71,
-      "name": "Philipp Schuster",
+      "name": "lwz23",
       "score": 2
    },
    {
       "rank": 72,
-      "name": "Shen Bowen",
+      "name": "yydawx",
+      "score": 2
+   },
+   {
+      "rank": 73,
+      "name": "bmalum",
+      "score": 2
+   },
+   {
+      "rank": 74,
+      "name": "\u671d\u5009\u6c34\u5e0c",
+      "score": 2
+   },
+   {
+      "rank": 75,
+      "name": "Jia Qingtong",
+      "score": 2
+   },
+   {
+      "rank": 76,
+      "name": "yanchaomei",
+      "score": 2
+   },
+   {
+      "rank": 77,
+      "name": "Haixin Xu",
+      "score": 2
+   },
+   {
+      "rank": 78,
+      "name": "YanLien",
+      "score": 2
+   },
+   {
+      "rank": 79,
+      "name": "Philipp Schuster",
       "score": 2
    }
 ]
