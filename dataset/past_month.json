@@ -2,32 +2,32 @@
    {
       "rank": 1,
       "name": "Jianfeng Jiang",
-      "score": 110
+      "score": 116
    },
    {
       "rank": 2,
-      "name": "Ruihan Li",
-      "score": 80
+      "name": "Chengjun Chen",
+      "score": 104
    },
    {
       "rank": 3,
-      "name": "Chengjun Chen",
-      "score": 53
+      "name": "Ruihan Li",
+      "score": 71
    },
    {
       "rank": 4,
+      "name": "Halifuda",
+      "score": 42
+   },
+   {
+      "rank": 5,
       "name": "Tao Su",
       "score": 32
    },
    {
-      "rank": 5,
+      "rank": 6,
       "name": "MoFish",
       "score": 30
-   },
-   {
-      "rank": 6,
-      "name": "dragon",
-      "score": 28
    },
    {
       "rank": 7,
@@ -37,121 +37,151 @@
    {
       "rank": 8,
       "name": "QcN3ep",
-      "score": 17
+      "score": 20
    },
    {
       "rank": 9,
-      "name": "Qingsong Chen",
+      "name": "Ruowen Qin",
       "score": 17
    },
    {
       "rank": 10,
-      "name": "Lei Li",
-      "score": 15
+      "name": "Qingsong Chen",
+      "score": 17
    },
    {
       "rank": 11,
-      "name": "zhuowei shao",
+      "name": "Ruowen Qin",
       "score": 13
    },
    {
       "rank": 12,
-      "name": "lhx-ruc",
+      "name": "zhuowei shao",
       "score": 13
    },
    {
       "rank": 13,
-      "name": "Ruowen Qin",
-      "score": 11
+      "name": "lwz23",
+      "score": 12
    },
    {
       "rank": 14,
-      "name": "lwz23",
-      "score": 10
+      "name": "Tate, Hongliang Tian",
+      "score": 11
    },
    {
       "rank": 15,
-      "name": "Tate, Hongliang Tian",
-      "score": 9
+      "name": "lhx-ruc",
+      "score": 11
    },
    {
       "rank": 16,
-      "name": "Halifuda",
-      "score": 7
+      "name": "Tonyyang0606",
+      "score": 10
    },
    {
       "rank": 17,
+      "name": "Lei Li",
+      "score": 10
+   },
+   {
+      "rank": 18,
+      "name": "Philipp Schuster",
+      "score": 9
+   },
+   {
+      "rank": 19,
+      "name": "dragon",
+      "score": 8
+   },
+   {
+      "rank": 20,
       "name": "lwz23",
       "score": 7
    },
    {
-      "rank": 18,
+      "rank": 21,
+      "name": "zzj-5341",
+      "score": 6
+   },
+   {
+      "rank": 22,
+      "name": "1sh1ro",
+      "score": 6
+   },
+   {
+      "rank": 23,
       "name": "Zhou JiPing",
       "score": 6
    },
    {
-      "rank": 19,
+      "rank": 24,
       "name": "JensenWei007",
       "score": 5
    },
    {
-      "rank": 20,
+      "rank": 25,
       "name": "Boyang Xue",
       "score": 5
    },
    {
-      "rank": 21,
-      "name": "Philipp Schuster",
-      "score": 4
-   },
-   {
-      "rank": 22,
-      "name": "Marsman1996",
-      "score": 4
-   },
-   {
-      "rank": 23,
-      "name": "asta",
-      "score": 4
-   },
-   {
-      "rank": 24,
-      "name": "Junrui Luo",
-      "score": 4
-   },
-   {
-      "rank": 25,
-      "name": "rikosellic",
-      "score": 4
-   },
-   {
       "rank": 26,
-      "name": "harry",
+      "name": "driftwright",
       "score": 4
    },
    {
       "rank": 27,
+      "name": "Philipp Schuster",
+      "score": 4
+   },
+   {
+      "rank": 28,
+      "name": "Marsman1996",
+      "score": 4
+   },
+   {
+      "rank": 29,
+      "name": "asta",
+      "score": 4
+   },
+   {
+      "rank": 30,
+      "name": "Junrui Luo",
+      "score": 4
+   },
+   {
+      "rank": 31,
+      "name": "rikosellic",
+      "score": 4
+   },
+   {
+      "rank": 32,
       "name": "bdm-k",
       "score": 3
    },
    {
-      "rank": 28,
+      "rank": 33,
+      "name": "Theolux",
+      "score": 2
+   },
+   {
+      "rank": 34,
+      "name": "G1en-114",
+      "score": 2
+   },
+   {
+      "rank": 35,
+      "name": "Neo_Wang",
+      "score": 2
+   },
+   {
+      "rank": 36,
       "name": "Wzhongkai",
       "score": 2
    },
    {
-      "rank": 29,
+      "rank": 37,
       "name": "lwz23",
-      "score": 2
-   },
-   {
-      "rank": 30,
-      "name": "yydawx",
-      "score": 2
-   },
-   {
-      "rank": 31,
-      "name": "Boyang Xue",
       "score": 2
    }
 ]
